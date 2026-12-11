@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ee">
+  <meta name="description" content="Katalog demo rental kamera, audio, dan perlengkapan acara. Temukan gear yang pas untuk ide berikutnya.">
+  <meta property="og:title" content="Namarental — Rental gear, siap jalan">
+  <meta property="og:description" content="Jelajahi katalog demo kamera, audio, dan lighting untuk kebutuhan produksi dan acara.">
+  <meta property="og:type" content="website">
+  <title>Namarental — Rental gear, siap jalan</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="demo-ribbon"><span class="demo-dot"></span> Situs demo • katalog, harga, dan stok adalah data contoh</div>
+  <header class="site-header">
+    <div class="wrap header-wrap">
+      <div class="header-top">
+        <a class="logo" id="logo" href="./" aria-label="Namarental beranda">
+          <span class="logo-mark">N</span><span class="logo-word">Namarental<small>GEAR & RENTAL</small></span>
+        </a>
+        <nav class="tabs" aria-label="Navigasi katalog">
+          <button data-tab="rental" class="on">Rental</button>
+          <button data-tab="jual">Jual beli</button>
+          <button data-tab="artikel">Jurnal</button>
+        </nav>
+        <div class="header-actions">
+          <button id="theme" class="icon-button" aria-label="Ganti tema" title="Ganti tema">◐</button>
+          <button id="cartBtn" class="cart-button" aria-label="Buka keranjang">Keranjang <span id="count">0</span></button>
+        </div>
+      </div>
+      <div class="search-row">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="Cari kamera, audio, lighting…" aria-label="Cari produk"></label>
+        <a class="contact-button" id="waTop" target="_blank" rel="noopener">Tanya via WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="filter-row" id="filters">
+        <label class="select-wrap"><span class="sr-only">Pilih cabang</span><select id="branch" aria-label="Pilih cabang"></select></label>
+        <div class="date-controls"><label><span>Mulai</span><input type="date" id="start" aria-label="Tanggal mulai sewa"></label><span class="date-arrow">→</span><label><span>Selesai</span><input type="date" id="end" aria-label="Tanggal selesai sewa"></label><b id="days" class="day-count"></b></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <div class="eyebrow"><span>01</span> GEAR UNTUK IDE BESAR</div>
+      <h1 id="hero-title">Siapkan gear.<br><em>Fokus ke acaranya.</em></h1>
+      <p>Kamera, audio, dan lighting untuk produksi yang terasa lebih siap. Pilih perangkatnya, tentukan tanggal, dan bereskan detail lewat WhatsApp.</p>
+      <div class="hero-actions"><a href="#katalog" class="hero-cta">Jelajahi katalog <span>↓</span></a><span class="hero-note">Rental fleksibel · Pilihan siap pakai</span></div>
+      <div class="hero-stats"><div><strong>Gear</strong><span>terkurasi</span></div><div><strong>Siap</strong><span>untuk berbagai acara</span></div><div><strong>Praktis</strong><span>pesan via WhatsApp</span></div></div>
+    </div>
+    <div class="hero-visual">
+      <img src="assets/hero-studio.jpg" alt="Set kamera dan pencahayaan di dalam studio">
+      <div class="hero-image-overlay"></div>
+      <div class="hero-stamp"><span>PRODUCTION<br>READY</span><b>NR</b></div>
+      <div class="hero-caption"><span>STUDIO / SETUP</span><span>GEAR NO. 001</span></div>
+      <div class="hero-index">N° 01</div>
+    </div>
+  </section>
+
+  <main class="wrap" id="katalog">
+    <div class="section-heading">
+      <div><div class="eyebrow"><span>02</span> TEMUKAN PERLENGKAPAN</div><h2>Katalog pilihan<span>.</span></h2></div>
+      <p>Filter perangkat yang kamu butuhkan.<br>Harga di bawah adalah estimasi demo.</p>
+    </div>
+    <div id="main"><p class="empty">Memuat katalog…</p></div>
+  </main>
+
+  <section class="how-it-works wrap">
+    <div class="eyebrow"><span>03</span> CARA PESAN</div>
+    <div class="steps"><article><b>01</b><h3>Pilih gear</h3><p>Temukan perlengkapan yang cocok untuk kebutuhanmu.</p></article><article><b>02</b><h3>Tentukan jadwal</h3><p>Atur tanggal rental dan cek estimasi durasi di atas.</p></article><article><b>03</b><h3>Kirim detail</h3><p>Rangkuman pesanan siap diteruskan lewat WhatsApp.</p></article></div>
+  </section>
+
+  <footer class="site-footer wrap" id="foot">
+    <div class="footer-brand"><span class="logo-mark">N</span><div><strong>Namarental</strong><span>GEAR & RENTAL</span></div></div>
+    <p>Demo katalog rental & jual beli.<br>Ubah harga, kontak, stok, dan foto sebelum digunakan untuk bisnis.</p>
+    <a href="admin.html" class="admin-link">Informasi admin ↗</a>
+  </footer>
+  <a class="contact-fab" id="waFab" target="_blank" rel="noopener" aria-label="Hubungi melalui WhatsApp">WhatsApp <span>↗</span></a>
+  <nav class="bottom-nav" aria-label="Navigasi bawah"><button data-tab="rental">Rental</button><button data-tab="jual">Jual beli</button><button data-open="cart">Keranjang</button><button data-tab="artikel">Jurnal</button></nav>
+  <dialog id="dlg" aria-label="Detail katalog"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

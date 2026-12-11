@@ -1,0 +1,14 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Katalog Rental dan Jual Beli</title><meta name="description" content="Katalog sewa dan jual peralatan. Pesan lewat WhatsApp."><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap">
+ <div class="row between"><a class="logo" id="logo" href="#"></a><div class="row"><button id="theme" aria-label="Ganti tema">🌓</button><button id="cartBtn" aria-label="Keranjang">🛒 <span id="count">0</span></button></div></div>
+ <div class="tabs"><button data-tab="rental">Rental</button><button data-tab="jual">Jual Beli</button><button data-tab="artikel">Artikel</button></div>
+ <div class="row search"><input id="q" type="search" placeholder="Cari nama, merek, atau model"><a class="btn wa" id="waTop" target="_blank" rel="noopener">WA</a></div>
+ <div class="row" id="filters" style="margin-top:8px"><select id="branch" aria-label="Cabang"></select><input type="date" id="start" aria-label="Mulai sewa"><input type="date" id="end" aria-label="Selesai sewa"><b id="days" class="mute"></b></div>
+</div></header>
+<main class="wrap" id="main"><p class="empty">Memuat...</p></main>
+<footer class="wrap mute" id="foot"></footer>
+<a class="btn wa fab" id="waFab" target="_blank" rel="noopener">💬 Chat</a>
+<nav class="bottom"><button data-tab="rental">🏪<br>Rental</button><button data-tab="jual">🏷️<br>Jual Beli</button><button data-open="cart">🛒<br>Keranjang</button><button data-tab="artikel">📰<br>Artikel</button></nav>
+<dialog id="dlg"></dialog>
+<script src="data.js"></script><script src="app.js"></script></body></html>
